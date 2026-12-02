@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --color-navigation: #17253c;
+  --color-canvas: #f1f5fa;
+  --color-cobalt: #164dc7;
+  --color-cobalt-hover: #123da0;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-slate-900 antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-blue-500;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply min-w-0 rounded-xl border border-slate-200 bg-white shadow-xs;
+  }
+
+  .field {
+    @apply h-10 w-full min-w-0 rounded-md border border-slate-300 bg-white px-3 text-sm tabular-nums text-slate-900 disabled:bg-slate-50 disabled:text-slate-500;
+  }
+}
